@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Virtual environments
+venv/
+.env/
+
+# Models (optional – remove if you want to track models)

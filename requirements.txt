@@ -3,3 +3,4 @@ pandas
 plotly
 openpyxl>=3.1.2
 pycountry
+scikit-learn
